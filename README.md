@@ -4,6 +4,8 @@ A console to-do list written in Java. Tasks are stored in an SQLite database thr
 
 This is the second version of my task manager. The first version kept tasks only in memory, then in a text file. In this version storage moved to a real database.
 
+Previous version (one file, text file storage): [task-manager-java](https://github.com/Saneking3169/task-manager-java)
+
 ## Features
 
 - `add` – add a task
